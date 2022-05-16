@@ -20,12 +20,11 @@
 |Sl no.|Objectives|
 |------|----------|
 |1|Correct colour identification|
-|2|The machine should be good looking.
+|2|Aesthetically pleasing.
 |3|The cars are parked in slots
-|4|Reward giving
+|4|Reinforcement.
 |5|Semi-automatic
-|6|All materials used should be non toxic
-|7|Easy to carry
+|6|Easy to carry
 
 ## 1.3Identifying Constraints
 |Sl no|Constraints|
@@ -33,10 +32,10 @@
 |1|Apart from specified colours other colours are not identified.
 |2|The slots will not exceed 4 
 |3|The machine should not exceed 2ft x 2ft x 2ft
-|4|The machine should be built with specified budget
-|5|The machine should be built with the specified weight
+|4|The machine should not exceed Rs 3000.
+|5|The machine should be below 1.5kg
 |6|Below 5yrs of age.
-|7|Before 2-3 months.
+|7|Before 3 months.
 
 ## 1.4Establish Functions
 |Sl No|Functions|
@@ -44,7 +43,7 @@
 |1|The machine will identified specified colours|
 |2|Reward giving|
 |3|The colour of the car should be displayed|
-|4|Voice message|
+|4|Prompting the user about the colour through voice|
 
 ## Problem Definition
 Design a semi-automatic multilevel car parking model which should be able to park maximum of four cars in four slots one above the other. The machine should be able to detect the colour of the car and match it with the colour of the slot. The detected colour should be displayed on the screen with the voice message. When all the slots are full,machine should close the gate and reward the kid. The machine should not exceed 2ft x 2ft x 2ft in dimensions and 1.5kg in weight. Machine should be attractive and aesthetically pleasing to the kids. Overall budget should not exceed Rs 2000. 
