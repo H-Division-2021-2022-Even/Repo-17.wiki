@@ -24,7 +24,8 @@
 |3|The cars are parked in slots
 |4|Reinforcement.
 |5|Semi-automatic
-|6|Easy to carry
+|6|Easy to carry.
+|7|Accuracy in detection of colours.
 
 ## 1.3Identifying Constraints
 |Sl no|Constraints|
