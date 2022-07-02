@@ -1,10 +1,7 @@
 ## Motor Sizing
-
-
-
-
+| |            |                      |                      |
+|-|------------|----------------------|-----------------------|
 1 | OUTER DISK | D=28cm   T=2mm=0.2cm | V1=123.166   M1=145.33
--- | -- | -- | --
 2 | INNER DISK | D=24cm   T=2mm=0.2cm | V2=90.48   M2=106.76
 3 | SLOTS | L=10cm   B=2mm=0.2cm   H=4cm | V3=8X6=48   M3=56.64
 4 | STANDS | D=2cm   L=10cm | V4=31.42x4=125.68   M4=148.3
@@ -17,10 +14,3 @@
   |   |   | Total   M=1049.97
 
 
-
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
-
-<!--EndFragment-->
-</body>
-
-</html>
